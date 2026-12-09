@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="3,1"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-07 03:17:16 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDc7IjAyOjEzOjE0ICI7MjMxNg=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDc7IjAzOjE3OjE2ICI7OTsyNDM5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end="6" direction="inc" step="1">
+                <if expression="i%2 == 0">
+                    <then>
+                        <output expression="i &amp; &quot; - juft&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="i &amp;&quot; - toq&quot;" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
